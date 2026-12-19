@@ -1,0 +1,1 @@
+{"name":"Reelbox","short_name":"Reelbox","start_url":"./","scope":"./","display":"browser","background_color":"#f6f5ef","theme_color":"#f6f5ef","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}],"share_target":{"action":"./","method":"GET","params":{"url":"url","text":"text","title":"title"}}}

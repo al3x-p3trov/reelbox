@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5ef"><meta name="referrer" content="no-referrer">
+<title>Reelbox • Personal library</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body>
+<header><img width="38" height="38" src="icon.png" alt="">Reelbox<button id="setup">iPhone setup ↗</button></header>
+<main>
+<section>
+<h1>Keep the good stuff.</h1>
+<p>Save a Reel, a link or a thought. Ask about it anytime.</p>
+<form id="capture">
+<textarea id="source" placeholder="Paste a link or text…" aria-label="Link or text" required rows="2"></textarea>
+<details id="more"><summary>Add a title, transcript or video</summary>
+<input id="label" placeholder="Title" aria-label="Title">
+<textarea id="notes" placeholder="Caption, transcript or your notes" aria-label="Caption, transcript or notes"></textarea>
+<label class="file">Sample 6 stills from a local video<input type="file" id="video" accept="video/*"></label>
+<small>Only the stills are saved. Audio and the original stay on your device.</small>
+<div id="preview"></div></details>
+<div class="row"><input id="question" placeholder="Ask a question (optional)" aria-label="Question"><button class="primary" id="save">＋ Save</button></div>
+</form>
+<div role="status" id="status"></div>
+</section>
+<section>
+<div class="row"><h2>Library <span id="count"></span></h2><button id="backup">Export</button><button id="restore">Import</button><input id="file" type="file" hidden accept=".json"></div>
+<input id="search" type="search" placeholder="Search your library" aria-label="Search your library">
+<div id="list"></div>
+<footer>Stored in this browser only. Export a backup before clearing site data.</footer>
+</section>
+</main>
+<dialog id="help"><button class="close" aria-label="Close">✕</button><h2>Share from iPhone</h2>
+<p>In Safari, tap Share → Add to Home Screen. Turn off “Open as Web App” if available so the icon opens the same Safari library as your Shortcut.</p>
+<ol><li>In Shortcuts, create “Save to Reelbox”. Open Details, enable Show in Share Sheet and accept URLs and Text.</li>
+<li>Add <b>URL Encode</b> with Shortcut Input.</li><li>Add <b>Text</b>. Paste the prefix below, then insert the URL Encoded Text variable directly after the equals sign.
+<code id="prefix"></code><button id="copyPrefix">Copy prefix</button></li>
+<li>Add <b>Open URLs</b> with the Text result. Use Safari as your default browser.</li></ol>
+<p>In Instagram tap Share → More → Save to Reelbox. It saves immediately. Tap Ask to add a question. If sharing is unavailable, copy the link and paste it here.</p>
+<small>Safari and a standalone Home Screen app can have separate libraries. Use Export and Import to move items.</small></dialog>
+<dialog id="ask"><button class="close" aria-label="Close">✕</button><h2>Ask ChatGPT</h2>
+<p id="subject"></p>
+<textarea id="prompt" aria-label="Question for ChatGPT" placeholder="What should I take away from this?"></textarea>
+<div id="frames"></div>
+<p>Copy the prompt, open ChatGPT and paste it into a chat. Attach any saved stills there. If Instagram blocks access, add a transcript or screenshots.</p>
+<button class="primary" id="copy">Copy prompt</button> <a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a>
+<textarea id="manual" hidden readonly aria-label="Prompt to copy"></textarea>
+</dialog>
+</body></html>

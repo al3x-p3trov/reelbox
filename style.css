@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ef;color:#173c34;font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:780px;margin:auto;padding:24px}
+header,.row{display:flex;align-items:center;gap:10px}
+header{font-weight:800;font-size:23px;letter-spacing:-1px}
+header img{border-radius:11px}
+header button,h2{margin-right:auto}
+header button{margin:0 0 0 auto;background:transparent;border:1px solid #c5ccc4}
+h1{font:normal clamp(34px,6vw,57px)/1.1 Georgia,serif;letter-spacing:-.05em;margin:12px 0}
+p,small,footer,summary{color:#54665f;overflow-wrap:anywhere}
+small,footer{font-size:13px}
+p{margin:10px 0 20px}
+form,article,dialog{background:white;border-radius:22px;border:1px solid #dedfd6;padding:20px;box-shadow:0 4px 12px #163c3405}
+input,textarea,button,.button{font:inherit;color:inherit;min-width:0;border:0;border-radius:12px;padding:12px}
+input,textarea{width:100%;background:#f6f6f2;margin:5px 0;resize:vertical}
+#source{background:white;font-size:20px;padding:4px}
+button,.button,summary,.file{cursor:pointer;font-size:14px;font-weight:600}
+button,.button{background:#eaf0e9;text-decoration:none;display:inline-block;white-space:nowrap}
+button:hover,.button:hover{background:#d4f781;color:#173c34}
+.primary{background:#173c34;color:white;padding:14px 20px}
+summary{padding:10px 0}
+details{border-top:1px solid #eee;margin:6px 0}
+h2{letter-spacing:-.04em;font-size:24px}
+#count{font-size:14px;border-radius:20px;background:#d4f781;padding:3px 9px;vertical-align:middle}
+#status{min-height:32px;padding:6px;font-size:14px}
+#search{background:#e9ebe3}
+article{margin:12px 0;overflow-wrap:anywhere}
+article h3{margin:6px 0;font-size:18px}
+article a{color:inherit}
+article .row{margin-top:14px;flex-wrap:wrap}
+article button:last-child{margin-left:auto;background:transparent;color:#994636}
+footer{text-align:center;padding:18px 0}
+dialog{max-width:min(94vw,480px);color:inherit}
+dialog::backdrop{background:#102e28a8}
+.close{float:right}
+li{margin:12px 0}
+code{display:block;overflow-wrap:anywhere;padding:10px 0}
+#preview img,#frames img{max-width:100%;max-height:250px;display:block;margin:10px auto}
+#manual{height:150px}
+.empty{text-align:center;border:1px dashed #c3cdc2;border-radius:18px;padding:35px 12px;margin:12px 0}
+.empty b{display:block;font:24px Georgia;margin-bottom:8px}
+@media(max-width:540px){main,header{padding:16px}form,article{padding:14px}.row{gap:6px}.primary{padding:14px}button,.button{padding:11px}#capture .row{flex-wrap:wrap}#save{width:100%}}
