@@ -40,3 +40,7 @@ code{display:block;overflow-wrap:anywhere;padding:10px 0}
 .empty{text-align:center;border:1px dashed #c3cdc2;border-radius:18px;padding:35px 12px;margin:12px 0}
 .empty b{display:block;font:24px Georgia;margin-bottom:8px}
 @media(max-width:540px){main,header{padding:16px}form,article{padding:14px}.row{gap:6px}.primary{padding:14px}button,.button{padding:11px}#capture .row{flex-wrap:wrap}#save{width:100%}}
+#guide{color:inherit;text-underline-offset:3px}
+#template{font:14px/1.5 system-ui;background:#f6f6f2;border-radius:12px;padding:12px;margin:10px 0}
+dialog .button,dialog button{margin-bottom:5px}
+dialog ol{padding-left:22px}

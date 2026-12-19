@@ -10,7 +10,7 @@
 <main>
 <section>
 <h1>Keep the good stuff.</h1>
-<p>Save a Reel, a link or a thought. Ask about it anytime.</p>
+<p>Save links here or <a href="#setup" id="guide">set up direct sharing to ChatGPT</a> on iPhone.</p>
 <form id="capture">
 <textarea id="source" placeholder="Paste a link or text…" aria-label="Link or text" required rows="2"></textarea>
 <details id="more"><summary>Add a title, transcript or video</summary>
@@ -27,23 +27,36 @@
 <div class="row"><h2>Library <span id="count"></span></h2><button id="backup">Export</button><button id="restore">Import</button><input id="file" type="file" hidden accept=".json"></div>
 <input id="search" type="search" placeholder="Search your library" aria-label="Search your library">
 <div id="list"></div>
-<footer>Stored in this browser only. Export a backup before clearing site data.</footer>
+<footer>Save keeps items in this browser only. Anyone using this browser profile can see them. Export a backup before clearing site data.<br>Sending uses your phone’s ChatGPT account. The site owner receives no copy.</footer>
 </section>
 </main>
-<dialog id="help"><button class="close" aria-label="Close">✕</button><h2>Share from iPhone</h2>
+<dialog id="help"><button class="close" aria-label="Close">✕</button><h2>Send to ChatGPT</h2>
+<p>One-time setup on each iPhone. Sign in to the ChatGPT app with your account and check Memory in Settings.</p>
+<ol>
+<li>In Apple Shortcuts, tap + and name the shortcut exactly <b>Reelbox GPT</b>. In Details, enable <b>Show in Share Sheet</b>. Accept URLs and Text.</li>
+<li>Add <b>Ask for Input</b> (Text). Set the question to “Add a question above the link, or tap Done to remember.” Expand the action and set <b>Default Answer</b> to the <b>Shortcut Input</b> variable. Enable multiple lines if available.</li>
+<li>Add <b>Text</b>. Copy this template, paste it and insert the <b>Provided Input</b> variable from the previous action at the end.
+<code id="template"></code><button id="copyTemplate">Copy template</button></li>
+<li>Add the ChatGPT app’s <b>Ask ChatGPT</b> action. Use the Text result as its message. Keep Temporary Chat off if shown. Add <b>Show Result</b> with the ChatGPT response.</li>
+</ol>
+<p>From Instagram, tap Share → More → Reelbox GPT. Review the text and tap Done to send. This route skips the library. To keep a searchable copy, save here first, then tap Ask ChatGPT → Send via Shortcut.</p>
+<p>Only text and links go to the account signed in on this phone. This can start a separate chat. Memory is selective. Check ChatGPT settings to verify what was saved.</p>
+<details><summary>Optional shortcut for saving locally</summary>
 <p>In Safari, tap Share → Add to Home Screen. Turn off “Open as Web App” if available so the icon opens the same Safari library as your Shortcut.</p>
 <ol><li>In Shortcuts, create “Save to Reelbox”. Open Details, enable Show in Share Sheet and accept URLs and Text.</li>
 <li>Add <b>URL Encode</b> with Shortcut Input.</li><li>Add <b>Text</b>. Paste the prefix below, then insert the URL Encoded Text variable directly after the equals sign.
 <code id="prefix"></code><button id="copyPrefix">Copy prefix</button></li>
 <li>Add <b>Open URLs</b> with the Text result. Use Safari as your default browser.</li></ol>
 <p>In Instagram tap Share → More → Save to Reelbox. It saves immediately. Tap Ask to add a question. If sharing is unavailable, copy the link and paste it here.</p>
-<small>Safari and a standalone Home Screen app can have separate libraries. Use Export and Import to move items.</small></dialog>
+<small>Safari and a standalone Home Screen app can have separate libraries. Use Export and Import to move items.</small></details></dialog>
 <dialog id="ask"><button class="close" aria-label="Close">✕</button><h2>Ask ChatGPT</h2>
 <p id="subject"></p>
-<textarea id="prompt" aria-label="Question for ChatGPT" placeholder="What should I take away from this?"></textarea>
+<textarea id="prompt" aria-label="Question for ChatGPT" placeholder="Leave blank to ask ChatGPT to remember the takeaway"></textarea>
 <div id="frames"></div>
-<p>Copy the prompt, open ChatGPT and paste it into a chat. Attach any saved stills there. If Instagram blocks access, add a transcript or screenshots.</p>
-<button class="primary" id="copy">Copy prompt</button> <a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a>
+<p>Send this item’s title, text, link, notes and question to Reelbox GPT on your phone. Review before sending. Stills stay here.</p>
+<a class="button primary" id="send">Send via Shortcut ↗</a> <button id="instructions">iPhone setup</button>
+<p>For a specific conversation, paste the prompt there. If the Reel is inaccessible, attach the video if supported, stills or a transcript.</p>
+<button id="copy">Copy prompt</button> <a class="button" href="https://chatgpt.com/" target="_blank" rel="noopener">Open ChatGPT ↗</a>
 <textarea id="manual" hidden readonly aria-label="Prompt to copy"></textarea>
 </dialog>
 </body></html>
